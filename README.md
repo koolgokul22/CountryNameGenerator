@@ -1,27 +1,33 @@
-# CountryGenerator
+# Country Name Generator
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.2.7.
+**A small Angular app that shows a random country name, picked from a list of 194 countries, each time you press Generate.**
 
-## Development server
+![Angular](https://img.shields.io/badge/Angular_12-DD0031?logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+**[Live demo](https://randomcountryname.netlify.app/)**
 
-## Code scaffolding
+## Features
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- One-click random country name
+- Country list kept in its own module (`src/utils/countries.ts`)
 
-## Build
+## Getting started
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Angular 12 builds best on Node 14 or 16.
 
-## Running unit tests
+```bash
+git clone https://github.com/koolgokul22/CountryNameGenerator.git
+cd CountryNameGenerator
+npm install
+npm start                       # http://localhost:4200
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Project structure
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```
+src/app/app.component.ts    random pick
+src/app/app.component.html  button and result
+src/utils/countries.ts      country list
+```
