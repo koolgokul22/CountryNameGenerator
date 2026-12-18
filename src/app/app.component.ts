@@ -14,7 +14,7 @@ export class AppComponent {
 
   generate(){
     let length = countryList.length;    
-    let randomNo = Math.floor(Math.random()*(length+1));
+    let randomNo = Math.floor(Math.random()*length);
     this.country = countryList[randomNo];
   }
 }
